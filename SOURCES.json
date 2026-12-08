@@ -1,0 +1,138 @@
+{
+  "generatedAtUtc": "2026-12-08T08:20:12Z",
+  "storageFormat": "uncompressed-utf8-plain-text",
+  "upstreamSources": [
+    {
+      "name": "GeoNames cities500",
+      "url": "https://download.geonames.org/export/dump/cities500.zip",
+      "license": "CC-BY-4.0",
+      "bytes": 13952750,
+      "sha256": "e9e3f0998f786aa2e46aff052adeabab287ce3586d7b0d4acf18428bd707b69f"
+    },
+    {
+      "name": "GeoNames admin1CodesASCII",
+      "url": "https://download.geonames.org/export/dump/admin1CodesASCII.txt",
+      "license": "CC-BY-4.0",
+      "bytes": 151571,
+      "sha256": "2e4867f5397acb056ea26377601b57af37cb4c81399770225018e9e439e91ad3"
+    },
+    {
+      "name": "GeoNames admin2Codes",
+      "url": "https://download.geonames.org/export/dump/admin2Codes.txt",
+      "license": "CC-BY-4.0",
+      "bytes": 2371543,
+      "sha256": "2ba983fe7b9896e3afbc0a7178d3e9a323bb59b6bcde8d85487ce26026a9dc6d"
+    },
+    {
+      "name": "GeoNames hierarchy",
+      "url": "https://download.geonames.org/export/dump/hierarchy.zip",
+      "license": "CC-BY-4.0",
+      "bytes": 2073980,
+      "sha256": "585e79af7effdef8ba8dd5a6f812eedf02a4300aa630a2ab6fdbf6e8fc73615f"
+    },
+    {
+      "name": "GeoNames alternateNamesV2",
+      "url": "https://download.geonames.org/export/dump/alternateNamesV2.zip",
+      "license": "CC-BY-4.0",
+      "bytes": 205220874,
+      "sha256": "31fc500347945374106c397fe0adfaec9d2066ea5a7f3dc67e19e0509cf60a63"
+    },
+    {
+      "name": "GeoNames postal allCountries",
+      "url": "https://download.geonames.org/export/zip/allCountries.zip",
+      "license": "CC-BY-4.0",
+      "bytes": 20001623,
+      "sha256": "d4e6e6449a9db1073bae9222182f29ef529e6a80f0d37077a89297aab3adfd6c"
+    },
+    {
+      "name": "GeoNames JP localities",
+      "url": "https://download.geonames.org/export/dump/JP.zip",
+      "license": "CC-BY-4.0",
+      "bytes": 4960215,
+      "sha256": "4e4ca10bd5894409f39dfbac6913ec3c08496c1ca0e38f1e9ad6ec7d9972c736"
+    },
+    {
+      "name": "GLEIF ISO 20275 Entity Legal Forms v1.6",
+      "url": "https://www.gleif.org/lei-data/code-lists/iso-20275-entity-legal-forms-code-list/2026-02-19-elf-code-list-v1.6.csv",
+      "license": "CC0-1.0",
+      "bytes": 757673,
+      "sha256": "c55edc421e49ce362457f772d6bfa41f5fc63ecaadea74db5735722625506ef4"
+    },
+    {
+      "name": "OpenSanctions rigour org_types",
+      "url": "https://raw.githubusercontent.com/opensanctions/rigour/main/resources/names/org_types.yml",
+      "license": "MIT",
+      "bytes": 126592,
+      "sha256": "772d6c6cf48af7a5b4832ac9aab1e293f0002111f2abb9588377a0459f087f20"
+    },
+    {
+      "name": "Unicode Unihan Database",
+      "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+      "license": "Unicode-3.0",
+      "bytes": 8340649,
+      "sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
+    }
+  ],
+  "compiledArtifacts": {
+    "dict/geonames_cities.tsv": {
+      "rows": 217323,
+      "bytes": 12774204,
+      "sha256": "c7f846662078ec1b56de0b1a1fb1193f52162c45fd4c1c17b4725d276a8907f1"
+    },
+    "dict/legal_forms.tsv": {
+      "rows": 642,
+      "bytes": 30911,
+      "sha256": "7a6d2cbe7188ee39706cfd63e1c9526b8d0c6fc71c2263b7938db736ca6e2c05"
+    },
+    "dict/jp_machi_seed.tsv": {
+      "rows": 57681,
+      "bytes": 765843,
+      "sha256": "b2bcb0467b5cc3a10ece2eb86849d5f117b95bfab2502022d36211ba30dccc7d"
+    },
+    "dict/jp_kanji_variants.tsv": {
+      "rows": 366,
+      "bytes": 2960,
+      "sha256": "d535039b92d011d39c59d72fcecaefb81e184f78880feb905bc750c6b550c522"
+    },
+    "dict/road_suffixes.tsv": {
+      "rows": 24,
+      "bytes": 256,
+      "sha256": "13e0bf1d845191e0621ffdb4e73b04c8b62ab4f3487de51dc2a58619e808284f"
+    },
+    "dict/country_aliases.tsv": {
+      "rows": 52,
+      "bytes": 605,
+      "sha256": "1b4c5a0419eed9b728ece5928e3a222d7d8387d9993105f2d73e4119476f56df"
+    },
+    "dict/branch_qualifiers.tsv": {
+      "rows": 27,
+      "bytes": 329,
+      "sha256": "48d345e4abded0dec43ed87b78d22c01b2e1e557fd685874e112d574bf247b0c"
+    },
+    "dict/industry_generics.txt": {
+      "rows": 40,
+      "bytes": 354,
+      "sha256": "f19c6c6e0226ce409e3af4dafd3db589eebc098d89301d94c69cbedfe748baed"
+    },
+    "dict/care_of_markers.tsv": {
+      "rows": 20,
+      "bytes": 416,
+      "sha256": "0fe4050b17ed1a3523fec012705f3c18f9d071ab71913162277bbdb0e5eb7def"
+    },
+    "dict/cjk_city_prefixes.txt": {
+      "rows": 70,
+      "bytes": 614,
+      "sha256": "bad5df91ed1b2175491486024ba7e0fb0d743e6d83096bbfc5e26b1f60091ac8"
+    },
+    "dict/legacy_del_repairs.tsv": {
+      "rows": 2,
+      "bytes": 62,
+      "sha256": "5329ad182c851640764a05122f1e9251f6cdeb07cf32e5f9708ede1e014fc10a"
+    },
+    "dict/legacy_seam_lexicon.tsv": {
+      "rows": 61,
+      "bytes": 1240,
+      "sha256": "1050d6425f511fcd2eeb3c106919218b1fe6878fca6dd11f4371d2a4b9eb95cb"
+    }
+  }
+}

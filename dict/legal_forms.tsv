@@ -1,0 +1,643 @@
+# pattern	canonical_elf_group	country_hint	allow_glued
+co., ltd.	CORP_LTD		false
+co., ltd	CORP_LTD		false
+co.,ltd.	CORP_LTD		false
+co.,ltd	CORP_LTD		false
+co. ltd.	CORP_LTD		false
+co. ltd	CORP_LTD		false
+co ltd	CORP_LTD		true
+coltd	CORP_LTD		true
+company limited	CORP_LTD		true
+pte. ltd.	CORP_LTD		false
+pte. ltd	CORP_LTD		false
+pte ltd	CORP_LTD		true
+pteltd	CORP_LTD		true
+sdn. bhd.	CORP_LTD		false
+sdn bhd	CORP_LTD		true
+sdnbhd	CORP_LTD		true
+limited	CORP_LTD		true
+ltd.	CORP_LTD		false
+ltd	CORP_LTD		true
+有限责任公司	CORP_LTD	CN	true
+股份有限公司	CORP_LTD	CN	true
+有限公司	CORP_LTD	CN	true
+株式会社	CORP_LTD	JP	true
+(株)	CORP_LTD	JP	false
+㈱	CORP_LTD	JP	false
+有限会社	CORP_LTD	JP	true
+合同会社	CORP_LTD	JP	true
+주식회사	CORP_LTD	KR	true
+(주)	CORP_LTD	KR	false
+incorporated	CORP_INC		true
+inc.	CORP_INC		false
+inc	CORP_INC		true
+corporation	CORP_INC		true
+corp.	CORP_INC		false
+corp	CORP_INC		true
+gmbh & co. kg	CORP_LTD		false
+gmbh & co kg	CORP_LTD		false
+g.m.b.h.	CORP_LTD		false
+gmbh	CORP_LTD		true
+mbh	CORP_LTD		true
+gesellschaft mit beschraenkter haftung	CORP_LTD	DE	false
+gesellschaft mit beschränkter haftung	CORP_LTD	DE	false
+aktiengesellschaft	DE_AG		true
+ag & co. kg	PARTNERSHIP	DE	false
+ag & co kg	PARTNERSHIP	DE	false
+ag	DE_AG		true
+se	CORP_PLC		false
+societas europaea	CORP_PLC		false
+s.a.r.l.	FR_SA_SARL		false
+sarl	FR_SA_SARL		true
+s.a.s.	FR_SA_SARL		false
+sas	FR_SA_SARL		false
+s.a.	FR_SA_SARL		false
+sa	FR_SA_SARL		false
+societe anonyme	FR_SA_SARL	FR	false
+société anonyme	FR_SA_SARL	FR	false
+societa per azioni	CORP_PLC	IT	false
+società per azioni	CORP_PLC	IT	false
+s.p.a.	CORP_PLC	IT	false
+societa a responsabilita limitata	CORP_LTD	IT	false
+società a responsabilità limitata	CORP_LTD	IT	false
+s.r.l.	CORP_LTD	IT	false
+b.v.	FR_SA_SARL		false
+bv	FR_SA_SARL		false
+n.v.	FR_SA_SARL		false
+nv	FR_SA_SARL		false
+besloten vennootschap	FR_SA_SARL	NL	false
+naamloze vennootschap	FR_SA_SARL	NL	false
+a/s	CORP_PLC	DK	false
+aktieselskab	CORP_PLC	DK	false
+asa	CORP_PLC	NO	false
+allmennaksjeselskap	CORP_PLC	NO	false
+aktiebolag	CORP_LTD	SE	false
+osakeyhtio	CORP_LTD	FI	false
+osakeyhtiö	CORP_LTD	FI	false
+l.l.p.	PARTNERSHIP		false
+llp	PARTNERSHIP		true
+lp	PARTNERSHIP		false
+kg	PARTNERSHIP		false
+ohg	PARTNERSHIP		true
+a.d.	CORP_PLC		false
+a.m.b.a.	CORP_LTD		false
+aandeelhouder bestuurde besloten vennootschap	CORP_LTD	BQ	false
+ag & co. kgaa	PARTNERSHIP		false
+agricultural cooperative	COOP	US	false
+aksjeselskap	CORP_PLC	NO	false
+aktiengesellschaft mit sozialer zielsetzung	DE_AG	BE	false
+alap.	NONPROFIT		false
+alberta business corporation	CORP_INC	CA	false
+alberta cooperative	COOP	CA	false
+alberta limited liability partnership	PARTNERSHIP	CA	false
+alberta limited partnership	PARTNERSHIP	CA	false
+alberta loan corporation	CORP_INC	CA	false
+alberta professional corporation	CORP_INC	CA	false
+alberta trust corporation	CORP_INC	CA	false
+alberta unlimited liability corporation	CORP_LTD	CA	false
+annat fastighetsaktiebolag	CORP_PLC	FI	false
+asociación cooperativa	COOP	CR	false
+association coopérative	COOP	CA	false
+association d'avocats à responsabilité professionnelle individuelle	CORP_LTD	FR	false
+asunto-osakeyhtiö	CORP_PLC	FI	false
+autre sa coopérative à conseil d'administration	COOP	FR	false
+autre sa coopérative à directoire	COOP	FR	false
+autre sarl coopérative	COOP	FR	false
+autre société civile coopérative	COOP	FR	false
+b.v. & co. kg	PARTNERSHIP		false
+bankaktiebolag	CORP_PLC	SE	false
+banking company - scheduled urban cooperative bank	COOP	IN	false
+benefit corporation	CORP_INC	US	false
+benefit professional corporation	CORP_INC	US	false
+besloten vennootschap met beperkte aansprakelijkheid	CORP_LTD	BE	false
+besloten vennootschap naar nederlands recht	CORP_LTD	BQ	false
+besloten vennootschap van publiek recht	CORP_LTD	BE	false
+bostadsaktiebolag	CORP_PLC	FI	false
+bt.	PARTNERSHIP		false
+business corporation	CORP_INC	CA	false
+business corporations	CORP_INC	CA	false
+business development corporation	CORP_INC	US	false
+c. por a.	CORP_PLC		false
+caisse d'épargne et de prévoyance à forme coopérative	COOP	FR	false
+charitable incorporated organisation	CORP_INC	GB	false
+close corporation	CORP_INC	PH	false
+co-operative	COOP	AU	false
+co-operative association	COOP	CA	false
+co-operative corporation	CORP_INC	CA	false
+co-operative society	COOP	VC	false
+co-operatives	COOP	CA	false
+community development corporation	CORP_INC	US	false
+compañía de responsabilidad limitada	CORP_LTD	EC	false
+compañía de responsabilidad limitada con fin social	CORP_LTD	PR	false
+condominium corporation	CORP_INC	CA	false
+condominium corporations	CORP_INC	CA	false
+congressional chartered corporation	CORP_INC	US	false
+consumer cooperative	COOP	PR	false
+cooperativa	COOP	CL	false
+cooperativa de 2º grau	COOP	PT	false
+cooperativa de ahorro y crédito	COOP	PR	false
+cooperativa de consumo	COOP	PR	false
+cooperativa de credito	COOP	ES	false
+cooperativa de juvenil	COOP	PR	false
+cooperativa de trabajadores	COOP	PR	false
+cooperativa sociale	COOP	IT	false
+cooperativas	COOP	PE	false
+cooperative	COOP	CA	false
+cooperative association	COOP	US	false
+cooperative bank	COOP	US	false
+cooperative company	COOP	NZ	false
+cooperative corporation	CORP_INC	US	false
+cooperative grazing associations	COOP	US	false
+cooperative marketing association	COOP	US	false
+cooperative organization	COOP	NP	false
+cooperative society	COOP	IN	false
+coopérative	COOP	CA	false
+corporation constituée par une loi du parlement	CORP_INC	CA	false
+corporation created by an act of the legislature	CORP_INC	CA	false
+corporation de droit public	CORP_INC	CH	false
+corporation nonstock nonprofit	CORP_INC	US	false
+corporation professionnelle	CORP_INC	CA	false
+corporation sole	CORP_INC	US	false
+corporation without share capital	CORP_INC	CA	false
+corporations enacted by an act of parliament	CORP_INC	CA	false
+corporations formed by an act of the ontario legislative assembly	CORP_INC	CA	false
+corporations formed by an act of the saskatchewan legislature	CORP_INC	CA	false
+coöperatieve vennootschap met beperkte aansprakelijkheid	CORP_LTD	BE	false
+coöperatieve vennootschap met onbeperkte aansprakelijkheid	CORP_LTD	BE	false
+cty cp	CORP_PLC		false
+cty tnhh	CORP_LTD		false
+cty tnhh mtv	CORP_LTD		false
+d.d.	CORP_PLC		false
+d.n.o.	CORP_LTD		false
+d.o.o.	CORP_LTD		false
+dan bao you xian gong si	CORP_LTD	HK	false
+development corporation	CORP_INC	US	false
+dis tic ltd	CORP_LTD		false
+domestic benefit corporation	CORP_INC	US	false
+domestic business corporation	CORP_INC	US	false
+domestic corporation	CORP_INC	US	false
+domestic corporation professional corporation	CORP_INC	US	false
+domestic general partnership	PARTNERSHIP	US	false
+domestic limited cooperative association	COOP	US	false
+domestic limited liability company	CORP_LTD	US	false
+domestic limited liability partnership	PARTNERSHIP	US	false
+domestic limited partnership	PARTNERSHIP	US	false
+domestic limited partnership / limited liability limited partnership	PARTNERSHIP	VI	false
+domestic low-profit limited liability company	CORP_LTD	US	false
+domestic non-profit corporation	CORP_INC	US	false
+domestic partnership	PARTNERSHIP	US	false
+domestic professional limited liability company	CORP_LTD	US	false
+domestic profit corporation	CORP_INC	VI	false
+domestic public benefit corporation	CORP_INC	US	false
+domestic registered limited liability partnership	PARTNERSHIP	US	false
+domestic trade & labor corporation	CORP_INC	VI	false
+domestic unincorporated association	CORP_INC	US	false
+domesticated foreign corporation	CORP_INC	US	false
+domesticated foreign corporation professional corporation	CORP_INC	US	false
+e.g.	COOP		false
+e.k.	SOLE_PROP		false
+e.v.	NONPROFIT		false
+ecclesiastical corporation	CORP_INC	US	false
+edge act corporation	CORP_INC	US	false
+educational corporation	CORP_INC	PH	false
+eenpersoons besloten vennootschap met beperkte aansprakelijkheid	CORP_LTD	BE	false
+eg & co. kg	PARTNERSHIP		false
+egyes.	NONPROFIT		false
+ehf.	CORP_LTD		false
+einfache kommanditgesellschaft	PARTNERSHIP	BE	false
+einfache kommanditgesellschaft mit sozialer zielsetzung	PARTNERSHIP	BE	false
+eingetragene genossenschaft	COOP	DE	false
+eireli	CORP_LTD		false
+ek. för.	COOP		false
+electric cooperative corporations	CORP_INC	US	false
+electric cooperative nonprofit membership corporation	CORP_INC	US	false
+electric membership cooperative	COOP	US	false
+employee cooperative corporation	CORP_INC	US	false
+emprendedor de responsabilidad limitada	CORP_LTD	ES	false
+empresa individual de responsabilidad limitada	CORP_LTD	CL	false
+empresa unipersonal de responsabilidad limitada	CORP_LTD	PY	false
+erwerbs- und wirtschaftsgenossenschaft	COOP	AT	false
+estabelecimento individual de responsabilidade limitada	CORP_LTD	PT	false
+et.	PARTNERSHIP		false
+ets.	COOP		false
+europäische aktiengesellschaft	DE_AG	DE	false
+europäische genossenschaft	COOP	BE	false
+exempt limited partnership	PARTNERSHIP	KN	false
+exempted limited partnership	PARTNERSHIP	BS	false
+exempted partnership	PARTNERSHIP	BM	false
+exploitation agricole à responsabilité limitée	CORP_LTD	FR	false
+extraprovincial limited liability partnership	PARTNERSHIP	CA	false
+extraprovincial non-share corporation	CORP_INC	CA	false
+farm/ranch corporation	CORP_INC	US	false
+farm/ranch limited liability company	CORP_LTD	US	false
+financial corporations	CORP_INC	US	false
+for profit and not-for profit co-operatives	COOP	CA	false
+for-profit corporation	CORP_INC	US	false
+for-profit corporation close	CORP_INC	US	false
+for-profit corporation general stock	CORP_INC	US	false
+for-profit corporation professional	CORP_INC	US	false
+for-profit public benefit corporation	CORP_INC	US	false
+foreign benefit corporation	CORP_INC	US	false
+foreign corp professional corporation	CORP_INC	US	false
+foreign corporation	CORP_INC	US	false
+foreign general apartnership	PARTNERSHIP	US	false
+foreign limited cooperative association	COOP	US	false
+foreign limited liability company	CORP_LTD	US	false
+foreign limited liability partnership	PARTNERSHIP	US	false
+foreign limited partnership	PARTNERSHIP	US	false
+foreign limited partnership / limited liability limited partnership	PARTNERSHIP	VI	false
+foreign non-profit corporation	CORP_INC	US	false
+foreign non-profit limited liability company	CORP_LTD	US	false
+foreign partnership	PARTNERSHIP	US	false
+foreign professional limited liability company	CORP_LTD	US	false
+foreign profit corporation	CORP_INC	VI	false
+foreign resident corporation	CORP_INC	CA	false
+foreign trade & labor corporation	CORP_INC	VI	false
+försäkringsaktiebolag	CORP_PLC	FI	false
+gemeinnützige aktiengesellschaft	DE_AG	DE	false
+gemeinnützige gesellschaft mit beschränkter haftung	CORP_LTD	DE	false
+general business corporation	CORP_INC	US	false
+general cooperative association	COOP	US	false
+general partnership	PARTNERSHIP	KH	false
+genossenschaft	COOP	AT	false
+genossenschaft mit beschränkter haftung	COOP	BE	false
+genossenschaft mit beschränkter haftung mit sozialer zielsetzung	COOP	BE	false
+genossenschaft mit unbeschränkter haftung	COOP	BE	false
+genossenschaft mit unbeschränkter haftung mit sozialer zielsetzung	COOP	BE	false
+ggmbh	CORP_LTD		false
+gmbh & co. kgaa	PARTNERSHIP		false
+gmbh & co. ohg	PARTNERSHIP		false
+gong zhong gu fen you xian gong si	CORP_LTD	HK	false
+gǔ fèn yǒu xiàn gōng sī	CORP_LTD	TW	false
+hf.	CORP_LTD		false
+housing cooperative corporation	CORP_INC	US	false
+hé huǒ	PARTNERSHIP	TW	false
+incorporated association	CORP_INC	AU	false
+incorporated cell	CORP_INC	GG	false
+incorporated cell company	CORP_INC	GG	false
+incorporated limited partnerships	PARTNERSHIP	JE	false
+incorporated society	CORP_INC	NZ	false
+indigenous corporation	CORP_INC	AU	false
+insurance corporation	CORP_INC	US	false
+insurance corporations	CORP_INC	US	false
+insurance corporations incorporated under part v of the corporations act	CORP_INC	CA	false
+international business corporation	CORP_INC	AG	false
+international partnership	PARTNERSHIP	CK	false
+investment limited partnership	PARTNERSHIP	IE	false
+investmentaktiengesellschaft	DE_AG	DE	false
+julkinen osakeyhtiö	CORP_PLC	FI	false
+julkinen vakuutusosakeyhtiö	CORP_PLC	FI	false
+k.d.	PARTNERSHIP		false
+keskinäinen kiinteistöosakeyhtiö	CORP_PLC	FI	false
+kft.	CORP_LTD		false
+kft. fióktelep	CORP_LTD		false
+kht.	NONPROFIT		false
+kjsz.	SOE		false
+kkt.	PARTNERSHIP		false
+koll. şti.	PARTNERSHIP		false
+kollektivgesellschaft mit beschränkter haftung	CORP_LTD	LI	false
+kom. şti	PARTNERSHIP		false
+kommanditaktiengesellschaft	DE_AG	LI	false
+kommanditgesellschaft	PARTNERSHIP	AT	false
+kommanditgesellschaft auf aktien	PARTNERSHIP	BE	false
+kommanditgesellschaft auf aktien mit sozialer zielsetzung	PARTNERSHIP	BE	false
+kommanditgesellschaft fuer kollektive kapitalanlagen	PARTNERSHIP	CH	false
+kv.	PARTNERSHIP		false
+labuan islamic limited liability partnership	PARTNERSHIP	MY	false
+labuan islamic limited partnership	PARTNERSHIP	MY	false
+labuan islamic recognized limited liability partnership	PARTNERSHIP	MY	false
+labuan limited liability partnerships	PARTNERSHIP	MY	false
+labuan limited partnership	PARTNERSHIP	MY	false
+labuan pre-incorporated company	CORP_INC	MY	false
+labuan recognized limited liability partnership	PARTNERSHIP	MY	false
+limited cooperative assocation	COOP	US	false
+limited cooperative association	COOP	US	false
+limited liability company	CORP_LTD	KY	false
+limited liability limited partership	CORP_LTD	US	false
+limited liability limited partnership	PARTNERSHIP	US	false
+limited liability partnership	PARTNERSHIP	BS	false
+limited liability partnerships	PARTNERSHIP	CA	false
+limited liabilty partnerships	PARTNERSHIP	CA	false
+limited liablity partnership	PARTNERSHIP	US	false
+limited partnership	PARTNERSHIP	AU	false
+limited partnership - with legal personality	PARTNERSHIP	IM	false
+limited partnership - without legal personality	PARTNERSHIP	IM	false
+limited partnership association	PARTNERSHIP	US	false
+limited partnership for collective investments	PARTNERSHIP	CH	false
+limited partnership formed outside of bc	PARTNERSHIP	CA	false
+limited partnerships	PARTNERSHIP	GI	false
+limited partnerships formed in ns	PARTNERSHIP	CA	false
+ltd sti	CORP_LTD		false
+ltd. & co. kg	PARTNERSHIP		false
+master limited liability company	CORP_LTD	US	false
+mbh & co. kg	PARTNERSHIP		false
+micro-empresa de responsabilidad limitada	CORP_LTD	PA	false
+multistate cooperative society	COOP	IN	false
+mutual aid cooperative	COOP	US	false
+mutual benefit corporation	CORP_INC	US	false
+muu kiinteistöosakeyhtiö	CORP_PLC	FI	false
+māori incorporation	CORP_INC	NZ	false
+naamloze vennootschap / limited company by shares	FR_SA_SARL	SR	false
+naamloze vennootschap met een sociaal oogmerk	FR_SA_SARL	BE	false
+naamloze vennootschap van publiek recht	FR_SA_SARL	BE	false
+nebraska benefit corporation	CORP_INC	US	false
+new brunswick limited liability partnership	PARTNERSHIP	CA	false
+new generation co-operatives	COOP	CA	false
+non profit dom limited cooperative association	COOP	US	false
+non profit domesticated foreign corporation	CORP_INC	US	false
+non profit foreign corporation	CORP_INC	US	false
+non profit foreign limited cooperative association	COOP	US	false
+non stock corporation	CORP_PLC	US	false
+non taxable corporation	CORP_INC	US	false
+non-profit corporation	CORP_INC	US	false
+non-profit corporations	CORP_INC	CA	false
+non-profit limited liability company	CORP_LTD	US	false
+non-share corporations	CORP_INC	CA	false
+nonprofit corporation	CORP_INC	US	false
+nonprofit corporation mutual benefit	CORP_INC	US	false
+nonprofit corporation public benefit	CORP_INC	US	false
+nonprofit corporation religious	CORP_INC	US	false
+nonprofit electric generation and transmission cooperative corporation	CORP_INC	US	false
+nonprofit limited liability company	CORP_LTD	US	false
+nonstock corporation	CORP_PLC	PH	false
+not for profit corporation	CORP_INC	US	false
+not-for-profit corporation	CORP_INC	US	false
+not-for-profit corporations	CORP_INC	CA	false
+nt corporation	CORP_INC	CA	false
+nyrt.	CORP_PLC		false
+offene handelsgesellschaft	PARTNERSHIP	AT	false
+offene handelsgesellschaft mit sozialer zielsetzung	PARTNERSHIP	BE	false
+one person corporation	CORP_INC	PH	false
+oscip	NONPROFIT		false
+partg	PARTNERSHIP		false
+partg mbb	PARTNERSHIP		false
+partnerschaftsgesellschaft mit beschränkter berufshaftung	CORP_LTD	DE	false
+partnership	PARTNERSHIP	BS	false
+partnership en commendite or limited partnership	PARTNERSHIP	MT	false
+partnership en nom collectif	PARTNERSHIP	MT	false
+partnership firm	PARTNERSHIP	IN	false
+partnerships	PARTNERSHIP	CA	false
+piccola società cooperativa a responsabilità limitata	CORP_LTD	IT	false
+private act corporation	CORP_INC	CA	false
+private act not-for-profit corporation	CORP_INC	CA	false
+private fund limited partnership	PARTNERSHIP	GB	false
+private joint stock company	CORP_PLC	AE	false
+private limited by guarantee	CORP_LTD	GH	false
+private limited by share	CORP_LTD	GH	false
+private limited company	CORP_LTD	BN	false
+private limited corporation	CORP_LTD	CA	false
+private limited liability companies	CORP_LTD	BW	false
+private limited liability company	CORP_LTD	MT	false
+private unlimited liability corporation	CORP_LTD	CA	false
+privatgesellschaft mit beschränkter haftung	CORP_LTD	BE	false
+privatgesellschaft mit beschränkter haftung mit sozialer zielsetzung	CORP_LTD	BE	false
+professional benefit corporation	CORP_INC	US	false
+professional close corporation	CORP_INC	US	false
+professional corporation	CORP_INC	CA	false
+professional limited liability company	CORP_LTD	US	false
+professional limited liability limited partnership	PARTNERSHIP	US	false
+professional limited liabity partnership	PARTNERSHIP	US	false
+professional series limited liability company	CORP_LTD	US	false
+professional service corporation	CORP_INC	US	false
+professional services corporation	CORP_INC	US	false
+profit corporation	CORP_INC	US	false
+pty ltd	CORP_LTD		false
+public benefit corporation	CORP_INC	PR	false
+public benefit corporations	CORP_INC	US	false
+public corporation	CORP_INC	CH	false
+public joint stock company	CORP_PLC	AE	false
+public limited by guarantee	CORP_PLC	GH	false
+public limited company	CORP_PLC	KH	false
+public limited corporation	CORP_PLC	CA	false
+public limited liability companies	CORP_LTD	BW	false
+public limited liability company	CORP_LTD	MT	false
+public unlimited liability corporation	CORP_LTD	CA	false
+publicly traded corporation	CORP_INC	US	false
+publikt aktiebolag	CORP_PLC	FI	false
+publikt försäkringsaktiebolag	CORP_PLC	FI	false
+publikt ömsesidigt försäkringsaktiebolag	CORP_PLC	FI	false
+registered extraprovincial non-share corporation	CORP_INC	CA	false
+registered limited liability limited partnership	PARTNERSHIP	US	false
+registered limited liability partnership	PARTNERSHIP	US	false
+registration of extra-provincial corporations	CORP_INC	CA	false
+reit-aktiengesellschaft	DE_AG	DE	false
+religious corporation	CORP_INC	PH	false
+religious corporations	CORP_INC	US	false
+religious society or religious corporation	CORP_INC	US	false
+rt.	CORP_PLC		false
+rural cooperative association	COOP	US	false
+rural utility cooperative	COOP	CA	false
+s. de r.l. de c.v.	CORP_LTD		false
+s. en c.	PARTNERSHIP		false
+s.a.c.i. y f.	CORP_PLC		false
+s.a.c.i.f.i.	CORP_PLC		false
+s.a.c.i.f.i. y a.	CORP_PLC		false
+s.a.i.c.a.	CORP_PLC		false
+s.a.p.i de c.v.	CORP_PLC		false
+s.c.	PARTNERSHIP		false
+s.c.a.	CORP_PLC		false
+s.c.e i.	PARTNERSHIP		false
+s.cra.	PARTNERSHIP		false
+s.p.	SOLE_PROP		false
+s.r.o.	CORP_LTD		false
+sa coopérative artisanale à conseil d'administration	COOP	FR	false
+sa coopérative artisanale à directoire	COOP	FR	false
+sa coopérative d'intérêt maritime à directoire	COOP	FR	false
+sa coopérative de commerçants-détaillants à conseil d'administration	COOP	FR	false
+sa coopérative de commerçants-détaillants à directoire	COOP	FR	false
+sa coopérative de consommation à conseil d'administration	COOP	FR	false
+sa coopérative de consommation à directoire	COOP	FR	false
+sa coopérative de construction à conseil d'administration	COOP	FR	false
+sa coopérative de construction à directoire	COOP	FR	false
+sa coopérative de production de hlm à conseil d'administration	COOP	FR	false
+sa coopérative de transport à conseil d'administration	COOP	FR	false
+sa coopérative de transport à directoire	COOP	FR	false
+sa de cv	CORP_PLC		false
+sa union de sociétés coopératives à conseil d'administration	COOP	FR	false
+sa union de sociétés coopératives à directoire	COOP	FR	false
+sarl coopérative artisanale	COOP	FR	false
+sarl coopérative d'intérêt maritime	COOP	FR	false
+sarl coopérative de consommation	COOP	FR	false
+sarl coopérative de construction	COOP	FR	false
+sarl coopérative de transport	COOP	FR	false
+sarl union de sociétés coopératives	COOP	FR	false
+savings & credit cooperative	COOP	PR	false
+scottish charitable incorporated organisation	CORP_INC	GB	false
+scottish partnership	PARTNERSHIP	GB	false
+se & co. kg	PARTNERSHIP		false
+se & co. kgaa	PARTNERSHIP		false
+separate limited partnerships	PARTNERSHIP	JE	false
+series limited liability company	CORP_LTD	US	false
+sh.a.	CORP_PLC		false
+sh.k.	PARTNERSHIP		false
+sh.p.k.	CORP_LTD		false
+share corporations	CORP_INC	CA	false
+si ren gu fen you xian gong si	CORP_LTD	HK	false
+simple partnership	PARTNERSHIP	CH	false
+sociedad anonima	FR_SA_SARL	AR	false
+sociedad anonima europea	FR_SA_SARL	ES	false
+sociedad anonima laboral	FR_SA_SARL	ES	false
+sociedad anonima profesional	FR_SA_SARL	ES	false
+sociedad anonima unipersonal	FR_SA_SARL	AR	false
+sociedad anónima	FR_SA_SARL	BO	false
+sociedad anónima bursátil	FR_SA_SARL	MX	false
+sociedad anónima bursátil de capital variable	FR_SA_SARL	MX	false
+sociedad anónima bursátil de capital variable, bolsa de valores	FR_SA_SARL	MX	false
+sociedad anónima bursátil de capital variable, casa de bolsa	FR_SA_SARL	MX	false
+sociedad anónima bursátil de capital variable, sociedad controladora	FR_SA_SARL	MX	false
+sociedad anónima cerrada	FR_SA_SARL	PE	false
+sociedad anónima de capital variable	FR_SA_SARL	MX	false
+sociedad anónima de capital variable, bolsa de valores	FR_SA_SARL	MX	false
+sociedad anónima de capital variable, casa de bolsa	FR_SA_SARL	MX	false
+sociedad anónima de capital variable, casa de cambio	FR_SA_SARL	MX	false
+sociedad anónima de capital variable, centro cambiario	FR_SA_SARL	MX	false
+sociedad anónima de capital variable, contraparte central de valores	FR_SA_SARL	MX	false
+sociedad anónima de capital variable, financiera comunitaria	FR_SA_SARL	MX	false
+sociedad anónima de capital variable, financiera popular	FR_SA_SARL	MX	false
+sociedad anónima de capital variable, fondo de inversión de capitales	FR_SA_SARL	MX	false
+sociedad anónima de capital variable, institución de fianzas	FR_SA_SARL	MX	false
+sociedad anónima de capital variable, institución de seguros	FR_SA_SARL	MX	false
+sociedad anónima de capital variable, operadora de fondos de inversión	FR_SA_SARL	MX	false
+sociedad anónima de capital variable, sociedad controladora	FR_SA_SARL	MX	false
+sociedad anónima de capital variable, sociedad de información crediticia	FR_SA_SARL	MX	false
+sociedad anónima de capital variable, unión de crédito	FR_SA_SARL	MX	false
+sociedad anónima financiera comunitaria	FR_SA_SARL	MX	false
+sociedad anónima financiera popular	FR_SA_SARL	MX	false
+sociedad anónima institución de banca múltiple	FR_SA_SARL	MX	false
+sociedad anónima institución de fianzas	FR_SA_SARL	MX	false
+sociedad anónima institución de seguros	FR_SA_SARL	MX	false
+sociedad anónima mixta	FR_SA_SARL	BO	false
+sociedad anónima promotora de inversión	FR_SA_SARL	MX	false
+sociedad anónima promotora de inversión bursátil	FR_SA_SARL	MX	false
+sociedad anónima promotora de inversión bursátil de capital variable	FR_SA_SARL	MX	false
+sociedad anónima promotora de inversión de capital variable	FR_SA_SARL	MX	false
+sociedad anónima simplificada	FR_SA_SARL	DO	false
+sociedad anónima, bolsa de valores	FR_SA_SARL	MX	false
+sociedad anónima, casa de cambio	FR_SA_SARL	MX	false
+sociedad anónima, centro cambiario	FR_SA_SARL	MX	false
+sociedad anónima, sociedad de información crediticia	FR_SA_SARL	MX	false
+sociedad civil de responsabilidad limitada	CORP_LTD	PE	false
+sociedad colectiva	PARTNERSHIP	AR	false
+sociedad colectiva civil	PARTNERSHIP	CL	false
+sociedad colectiva comercial	PARTNERSHIP	CL	false
+sociedad comercial de responsabilidad limitada	CORP_LTD	PE	false
+sociedad cooperativa	COOP	AR	false
+sociedad cooperativa de ahorro y préstamo	COOP	MX	false
+sociedad cooperativa de ahorro y préstamo de capital variable	COOP	MX	false
+sociedad cooperativa de capital variable	COOP	MX	false
+sociedad cooperativa de consumidores de bienes y/o servicios	COOP	MX	false
+sociedad cooperativa de productores de bienes y/o servicios	COOP	MX	false
+sociedad cooperativa de responsabilidad limitada de capital variable	CORP_LTD	MX	false
+sociedad cooperativa europea	COOP	ES	false
+sociedad cooperativa limitada	CORP_LTD	MX	false
+sociedad cooperativa limitada de capital variable	CORP_LTD	MX	false
+sociedad cooperativa profesional	COOP	ES	false
+sociedad de producción rural de responsabilidad ilimitada	CORP_LTD	MX	false
+sociedad de producción rural de responsabilidad limitada	CORP_LTD	MX	false
+sociedad de responsabilidad limitada	CORP_LTD	CL	false
+sociedad de responsabilidad limitada de capital variable	CORP_LTD	MX	false
+sociedad de responsabilidad limitada microindustrial	CORP_LTD	MX	false
+sociedad de responsabilidad limitada o sociedad limitada	CORP_LTD	CR	false
+sociedad de responsabilidad limitada.	CORP_LTD	BO	false
+sociedad de responsaibilidad limitada	CORP_LTD	DO	false
+sociedad de responsalided limitada	CORP_LTD	AR	false
+sociedad limitada profesional	CORP_LTD	ES	false
+sociedad limitada unipersonal	CORP_LTD	ES	false
+sociedade anónima	FR_SA_SARL	PT	false
+sociedade anónima desportiva	FR_SA_SARL	PT	false
+sociedade anónima europeia	FR_SA_SARL	PT	false
+sociedade cooperativa	COOP	BR	false
+sociedade limitada	CORP_LTD	BR	false
+sociedade limitada unipessoal	CORP_LTD	BR	false
+societas cooperativa europaea	COOP	LU	false
+società a responsabilità limitata con unico socio	CORP_LTD	IT	false
+società a responsabilità limitata semplificata	CORP_LTD	IT	false
+società consortile a responsabilità limitata	CORP_LTD	IT	false
+società consortile cooperativa a responsabilità limitata	CORP_LTD	IT	false
+società cooperativa	COOP	IT	false
+società cooperativa a responsabilità limitata	CORP_LTD	IT	false
+società cooperativa consortile	COOP	IT	false
+società cooperativa europea	COOP	IT	false
+società per azioni con socio unico	CORP_PLC	IT	false
+société anonyme de droit public	FR_SA_SARL	BE	false
+société anonyme monégasque	FR_SA_SARL	MC	false
+société anonyme unipersonnelle	FR_SA_SARL	NE	false
+société anonyme à finalité sociale	FR_SA_SARL	BE	false
+société anonyme à participation publique	FR_SA_SARL	NE	false
+société civile coopérative d'intérêt maritime	COOP	FR	false
+société civile coopérative de consommation	COOP	FR	false
+société civile coopérative de construction	COOP	FR	false
+société civile coopérative entre médecins	COOP	FR	false
+société coopérative	COOP	BE	false
+société coopérative agricole	COOP	FR	false
+société coopérative de banque populaire	COOP	FR	false
+société coopérative de droit public	COOP	BE	false
+société coopérative de production de hlm anonyme à directoire	COOP	FR	false
+société coopérative européenne	COOP	BE	false
+société coopérative organisée sous forme de société anonyme	FR_SA_SARL	LU	false
+société coopérative à responsabilité illimitée	CORP_LTD	BE	false
+société coopérative à responsabilité illimitée à finalité sociale	CORP_LTD	BE	false
+société coopérative à responsabilité limitée	CORP_LTD	BE	false
+société coopérative à responsabilité limitée de droit public	CORP_LTD	BE	false
+société coopérative à responsabilité limitée à finalité sociale	CORP_LTD	BE	false
+société d'exercice libéral à responsabilité limitée	CORP_LTD	FR	false
+société d'exercice libéral à responsabilité limitée à associé unique	CORP_LTD	FR	false
+société en commandite par actions coopérative	COOP	FR	false
+société en commandite simple coopérative	COOP	FR	false
+société en nom collectif	PARTNERSHIP	BE	false
+société en nom collectif coopérative	PARTNERSHIP	FR	false
+société en nom collectif à finalité sociale	PARTNERSHIP	BE	false
+société en nom collectif à responsabilité limitée	PARTNERSHIP	CA	false
+société privée à responsabilité limitée	CORP_LTD	BE	false
+société privée à responsabilité limitée unipersonnelle	CORP_LTD	BE	false
+société privée à responsabilité limitée à finalité sociale	CORP_LTD	BE	false
+société unipersonelle à responsabilité limitée	CORP_LTD	MC	false
+société unipersonnelle à responsabilité limitée	CORP_LTD	BJ	false
+société à responsabilité limitée	CORP_LTD	BE	false
+société à responsabilité limitée de droit public	CORP_LTD	BE	false
+société à responsabilité limitée du nouveau-brunswick	CORP_LTD	CA	false
+société à responsabilité limitée simplifiée	CORP_LTD	LU	false
+sp. z o.o.	CORP_LTD		false
+special corporation for municipal development	CORP_INC	PR	false
+special employee owned corporation	CORP_INC	PR	false
+special purpose vehicle - partnership firm	PARTNERSHIP	IN	false
+sponsored by municipal corporation	CORP_INC	PR	false
+spółka z ograniczoną odpowiedzialnością	CORP_LTD	PL	false
+statutory close corporation	CORP_INC	US	false
+statutory public benefit limited liability company	CORP_LTD	US	false
+stiftung	NONPROFIT		false
+stiftung & co. kg	PARTNERSHIP		false
+stiftung & co. kgaa	PARTNERSHIP		false
+stock corporation	CORP_PLC	PH	false
+suarl	CORP_LTD		false
+sustainable business corporation	CORP_INC	US	false
+szöv.	COOP		false
+ug & co. kg	PARTNERSHIP		false
+ug & co. ohg	PARTNERSHIP		false
+uniform limited cooperative association	COOP	US	false
+unincorporated association	CORP_INC	GB	false
+unincorporated non-profit assocation	CORP_INC	US	false
+unincorporated non-profit association	CORP_INC	US	false
+unincorporated nonprofit association	CORP_INC	US	false
+union de sociétés coopératives agricoles	COOP	FR	false
+unlimited liability company	CORP_LTD	BS	false
+vakuutusosakeyhtiö	CORP_PLC	FI	false
+vennootschap met beperkte aansprakelijkheid	CORP_LTD	AW	false
+workers cooperative	COOP	PR	false
+you xian ze ren he huo	PARTNERSHIP	HK	false
+youth cooperative	COOP	PR	false
+youxian hehuo qiye	PARTNERSHIP	CN	false
+yugengaisya	CORP_LTD	JP	false
+yǒuxiàn gōngsī	CORP_LTD	TW	false
+zrt.	CORP_PLC		false
+éénpersoons-bvba	CORP_LTD		false
+öffentlich-rechtliche aktiengesellschaft	DE_AG	BE	false
+öffentlich-rechtliche genossenschaft	COOP	BE	false
+öffentlich-rechtliche genossenschaft mit beschränkter haftung	COOP	BE	false
+öffentlich-rechtliche gesellschaft mit beschränkter haftung	CORP_LTD	BE	false
+ömsesidigt fastighetsaktiebolag	CORP_PLC	FI	false
+公眾股份有限公司	CORP_LTD	HK	false
+擔保有限公司	CORP_LTD	HK	false
+有限合伙企业	PARTNERSHIP	CN	false
+有限責任合夥	PARTNERSHIP	HK	false
+私人股份有限公司	CORP_LTD	HK	false

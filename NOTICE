@@ -1,0 +1,26 @@
+Polaris Open Dictionaries — Third-Party Data Attributions
+=========================================================
+
+This repository distributes compiled offline lookup dictionaries derived
+exclusively from public, commercial-friendly open data sources. No customer
+or proprietary data is included.
+
+1. GeoNames Geographic Database
+   - Source: https://download.geonames.org/export/
+   - License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+   - Used in: dict/geonames_cities.tsv, dict/jp_machi_seed.tsv
+
+2. GLEIF ISO 20275 Entity Legal Forms (ELF) Code List (v1.6)
+   - Source: https://www.gleif.org/en/about-lei/code-lists/iso-20275-entity-legal-forms-code-list
+   - License: Creative Commons Zero 1.0 Universal (CC0 1.0)
+   - Used in: dict/legal_forms.tsv
+
+3. OpenSanctions rigour Organization Type Lexicons
+   - Source: https://github.com/opensanctions/rigour
+   - License: MIT License
+   - Used in: dict/legal_forms.tsv
+
+4. Unicode Character Database — Unihan Database
+   - Source: https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip
+   - License: Unicode License v3 (Unicode-3.0)
+   - Used in: dict/jp_kanji_variants.tsv

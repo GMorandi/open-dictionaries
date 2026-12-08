@@ -1,0 +1,21 @@
+# pattern	kind (PREFIX | FORWARDER | FACILITY)
+care of	PREFIX
+c/o	PREFIX
+c.o.	PREFIX
+o/b	PREFIX
+on behalf of	PREFIX
+转交	PREFIX
+轉交	PREFIX
+気付	PREFIX
+代收	PREFIX
+via	PREFIX
+dhl supply chain	FORWARDER
+kuehne + nagel	FORWARDER
+kuehne nagel	FORWARDER
+db schenker	FORWARDER
+nippon express	FORWARDER
+yamato transport	FORWARDER
+schenker	FORWARDER
+sinotrans	FORWARDER
+bonded warehouse	FACILITY
+保税仓	FACILITY

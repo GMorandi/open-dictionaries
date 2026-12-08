@@ -1,0 +1,25 @@
+# variant	canonical_abbr
+road	rd
+rd.	rd
+street	st
+st.	st
+avenue	ave
+ave.	ave
+boulevard	blvd
+blvd.	blvd
+drive	dr
+dr.	dr
+lane	ln
+ln.	ln
+court	ct
+ct.	ct
+parkway	pkwy
+pkwy.	pkwy
+highway	hwy
+hwy.	hwy
+place	pl
+pl.	pl
+terrace	ter
+strasse	str
+straße	str
+str.	str
