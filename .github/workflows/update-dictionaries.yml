@@ -1,0 +1,114 @@
+name: Weekly Open Dictionaries Update
+
+on:
+  schedule:
+    # Run every Monday at 03:00 UTC
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+    inputs:
+      force_rebuild:
+        description: "Force download and recompile even if upstream HTTP ETag/Content-Length are unchanged"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-dictionaries
+  cancel-in-progress: false
+
+jobs:
+  check-and-update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Snapshot baseline SOURCES.json
+        run: |
+          if [ -f SOURCES.json ]; then
+            cp SOURCES.json /tmp/baseline_sources.json
+          fi
+
+      - name: Probe upstream datasets (zero-download HTTP HEAD check)
+        id: probe
+        run: |
+          FORCE_FLAG=""
+          if [ "${{ inputs.force_rebuild }}" = "true" ]; then
+            FORCE_FLAG="--force"
+          fi
+          python3 scripts/fetch_upstream.py \
+            --sources-json SOURCES.json \
+            --meta-json /tmp/upstream_meta.json \
+            --check-only \
+            $FORCE_FLAG
+
+      - name: Record no-op summary when upstream is unchanged
+        if: steps.probe.outputs.upstream_changed != 'true'
+        run: |
+          {
+            echo "### No Upstream Changes Detected"
+            echo "All 10 upstream datasets match the recorded URL, HTTP \`ETag\`, and \`Content-Length\` in \`SOURCES.json\`. Skipped download and compilation."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Download changed upstream datasets
+        if: steps.probe.outputs.upstream_changed == 'true'
+        run: |
+          python3 scripts/fetch_upstream.py \
+            --sources-json SOURCES.json \
+            --raw-dir /tmp/open-dict-raw \
+            --meta-json /tmp/upstream_meta.json \
+            --download \
+            --force
+
+      - name: Compile plain UTF-8 dictionaries
+        if: steps.probe.outputs.upstream_changed == 'true'
+        run: |
+          python3 scripts/build_dictionaries.py \
+            --raw-dir /tmp/open-dict-raw \
+            --out-dir . \
+            --meta-json /tmp/upstream_meta.json
+
+      - name: Check whether compiled dict/ files changed
+        id: diff
+        if: steps.probe.outputs.upstream_changed == 'true'
+        run: |
+          if git diff --quiet -- dict/; then
+            echo "dict_changed=false" >> "$GITHUB_OUTPUT"
+            git checkout -- SOURCES.json
+            {
+              echo "### Compiled Output Unchanged"
+              echo "Upstream archives changed (${{ steps.probe.outputs.changed_keys }}), but all 12 compiled files under \`dict/\` are byte-for-byte identical. Skipped commit."
+            } >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "dict_changed=true" >> "$GITHUB_OUTPUT"
+            git diff --stat -- dict/
+          fi
+
+      - name: Run strict dictionary validation gate
+        if: steps.diff.outputs.dict_changed == 'true'
+        run: |
+          python3 scripts/validate_dictionaries.py \
+            --repo-dir . \
+            --baseline-sources /tmp/baseline_sources.json
+
+      - name: Commit and push updated dictionaries to main
+        if: steps.diff.outputs.dict_changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dict/ SOURCES.json
+          TODAY="$(date -u +%Y-%m-%d)"
+          CHANGED="${{ steps.probe.outputs.changed_keys }}"
+          git commit -m "chore(dict): refresh compiled open dictionaries (${TODAY})" \
+                     -m "Triggered by upstream updates: ${CHANGED:-manual}"
+          git push origin HEAD:main

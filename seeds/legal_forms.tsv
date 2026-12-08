@@ -1,0 +1,81 @@
+# pattern	canonical_elf_group	country_hint	allow_glued
+co., ltd.	CORP_LTD		false
+co., ltd	CORP_LTD		false
+co.,ltd.	CORP_LTD		false
+co.,ltd	CORP_LTD		false
+co. ltd.	CORP_LTD		false
+co. ltd	CORP_LTD		false
+co ltd	CORP_LTD		true
+coltd	CORP_LTD		true
+company limited	CORP_LTD		true
+pte. ltd.	CORP_LTD		false
+pte. ltd	CORP_LTD		false
+pte ltd	CORP_LTD		true
+pteltd	CORP_LTD		true
+sdn. bhd.	CORP_LTD		false
+sdn bhd	CORP_LTD		true
+sdnbhd	CORP_LTD		true
+limited	CORP_LTD		true
+ltd.	CORP_LTD		false
+ltd	CORP_LTD		true
+有限责任公司	CORP_LTD	CN	true
+股份有限公司	CORP_LTD	CN	true
+有限公司	CORP_LTD	CN	true
+株式会社	CORP_LTD	JP	true
+(株)	CORP_LTD	JP	false
+㈱	CORP_LTD	JP	false
+有限会社	CORP_LTD	JP	true
+合同会社	CORP_LTD	JP	true
+주식회사	CORP_LTD	KR	true
+(주)	CORP_LTD	KR	false
+incorporated	CORP_INC		true
+inc.	CORP_INC		false
+inc	CORP_INC		true
+corporation	CORP_INC		true
+corp.	CORP_INC		false
+corp	CORP_INC		true
+gmbh & co. kg	CORP_LTD		false
+gmbh & co kg	CORP_LTD		false
+g.m.b.h.	CORP_LTD		false
+gmbh	CORP_LTD		true
+mbh	CORP_LTD		true
+gesellschaft mit beschraenkter haftung	CORP_LTD	DE	false
+gesellschaft mit beschränkter haftung	CORP_LTD	DE	false
+aktiengesellschaft	DE_AG		true
+ag & co. kg	PARTNERSHIP	DE	false
+ag & co kg	PARTNERSHIP	DE	false
+ag	DE_AG		true
+se	CORP_PLC		false
+societas europaea	CORP_PLC		false
+s.a.r.l.	FR_SA_SARL		false
+sarl	FR_SA_SARL		true
+s.a.s.	FR_SA_SARL		false
+sas	FR_SA_SARL		false
+s.a.	FR_SA_SARL		false
+sa	FR_SA_SARL		false
+societe anonyme	FR_SA_SARL	FR	false
+société anonyme	FR_SA_SARL	FR	false
+societa per azioni	CORP_PLC	IT	false
+società per azioni	CORP_PLC	IT	false
+s.p.a.	CORP_PLC	IT	false
+societa a responsabilita limitata	CORP_LTD	IT	false
+società a responsabilità limitata	CORP_LTD	IT	false
+s.r.l.	CORP_LTD	IT	false
+b.v.	FR_SA_SARL		false
+bv	FR_SA_SARL		false
+n.v.	FR_SA_SARL		false
+nv	FR_SA_SARL		false
+besloten vennootschap	FR_SA_SARL	NL	false
+naamloze vennootschap	FR_SA_SARL	NL	false
+a/s	CORP_PLC	DK	false
+aktieselskab	CORP_PLC	DK	false
+asa	CORP_PLC	NO	false
+allmennaksjeselskap	CORP_PLC	NO	false
+aktiebolag	CORP_LTD	SE	false
+osakeyhtio	CORP_LTD	FI	false
+osakeyhtiö	CORP_LTD	FI	false
+l.l.p.	PARTNERSHIP		false
+llp	PARTNERSHIP		true
+lp	PARTNERSHIP		false
+kg	PARTNERSHIP		false
+ohg	PARTNERSHIP		true

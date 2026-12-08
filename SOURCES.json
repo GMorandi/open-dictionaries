@@ -1,74 +1,103 @@
 {
-  "generatedAtUtc": "2026-12-08T08:20:12Z",
+  "generatedAtUtc": "2026-12-08T08:36:32Z",
   "storageFormat": "uncompressed-utf8-plain-text",
   "upstreamSources": [
     {
+      "key": "geonames_cities500",
       "name": "GeoNames cities500",
       "url": "https://download.geonames.org/export/dump/cities500.zip",
       "license": "CC-BY-4.0",
+      "etag": "\"d4e6ee-662165edf7bb4\"",
+      "lastModified": "Tue, 08 Dec 2026 02:48:00 GMT",
       "bytes": 13952750,
       "sha256": "e9e3f0998f786aa2e46aff052adeabab287ce3586d7b0d4acf18428bd707b69f"
     },
     {
+      "key": "geonames_admin1",
       "name": "GeoNames admin1CodesASCII",
       "url": "https://download.geonames.org/export/dump/admin1CodesASCII.txt",
       "license": "CC-BY-4.0",
+      "etag": "\"25013-662165edf7f9c\"",
+      "lastModified": "Tue, 08 Dec 2026 02:48:00 GMT",
       "bytes": 151571,
       "sha256": "2e4867f5397acb056ea26377601b57af37cb4c81399770225018e9e439e91ad3"
     },
     {
+      "key": "geonames_admin2",
       "name": "GeoNames admin2Codes",
       "url": "https://download.geonames.org/export/dump/admin2Codes.txt",
       "license": "CC-BY-4.0",
+      "etag": "\"242fd7-662165edf7f9c\"",
+      "lastModified": "Tue, 08 Dec 2026 02:48:00 GMT",
       "bytes": 2371543,
       "sha256": "2ba983fe7b9896e3afbc0a7178d3e9a323bb59b6bcde8d85487ce26026a9dc6d"
     },
     {
+      "key": "geonames_hierarchy",
       "name": "GeoNames hierarchy",
       "url": "https://download.geonames.org/export/dump/hierarchy.zip",
       "license": "CC-BY-4.0",
+      "etag": "\"1fa57c-6621671651678\"",
+      "lastModified": "Tue, 08 Dec 2026 02:53:11 GMT",
       "bytes": 2073980,
       "sha256": "585e79af7effdef8ba8dd5a6f812eedf02a4300aa630a2ab6fdbf6e8fc73615f"
     },
     {
+      "key": "geonames_alternate_names",
       "name": "GeoNames alternateNamesV2",
       "url": "https://download.geonames.org/export/dump/alternateNamesV2.zip",
       "license": "CC-BY-4.0",
+      "etag": "\"c3b6c0a-6621670fc7aca\"",
+      "lastModified": "Tue, 08 Dec 2026 02:53:04 GMT",
       "bytes": 205220874,
       "sha256": "31fc500347945374106c397fe0adfaec9d2066ea5a7f3dc67e19e0509cf60a63"
     },
     {
+      "key": "geonames_postal",
       "name": "GeoNames postal allCountries",
       "url": "https://download.geonames.org/export/zip/allCountries.zip",
       "license": "CC-BY-4.0",
+      "etag": "\"1313357-6621675e57c62\"",
+      "lastModified": "Tue, 08 Dec 2026 02:54:27 GMT",
       "bytes": 20001623,
       "sha256": "d4e6e6449a9db1073bae9222182f29ef529e6a80f0d37077a89297aab3adfd6c"
     },
     {
+      "key": "geonames_jp",
       "name": "GeoNames JP localities",
       "url": "https://download.geonames.org/export/dump/JP.zip",
       "license": "CC-BY-4.0",
+      "etag": "\"4bafd7-662165122fb19\"",
+      "lastModified": "Tue, 08 Dec 2026 02:44:10 GMT",
       "bytes": 4960215,
       "sha256": "4e4ca10bd5894409f39dfbac6913ec3c08496c1ca0e38f1e9ad6ec7d9972c736"
     },
     {
-      "name": "GLEIF ISO 20275 Entity Legal Forms v1.6",
+      "key": "gleif_elf",
+      "name": "GLEIF ISO 20275 Entity Legal Forms",
       "url": "https://www.gleif.org/lei-data/code-lists/iso-20275-entity-legal-forms-code-list/2026-02-19-elf-code-list-v1.6.csv",
       "license": "CC0-1.0",
+      "etag": "\"b8fa9-662098a90b4fd\"",
+      "lastModified": "Mon, 07 Dec 2026 11:29:39 GMT",
       "bytes": 757673,
       "sha256": "c55edc421e49ce362457f772d6bfa41f5fc63ecaadea74db5735722625506ef4"
     },
     {
+      "key": "rigour_org_types",
       "name": "OpenSanctions rigour org_types",
       "url": "https://raw.githubusercontent.com/opensanctions/rigour/main/resources/names/org_types.yml",
       "license": "MIT",
+      "etag": "\"ed9df0d8f1a746279af5035fc859481d76363aa3827ecae72a84dd6d53d72c28\"",
       "bytes": 126592,
       "sha256": "772d6c6cf48af7a5b4832ac9aab1e293f0002111f2abb9588377a0459f087f20"
     },
     {
+      "key": "unicode_unihan",
       "name": "Unicode Unihan Database",
       "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
       "license": "Unicode-3.0",
+      "etag": "\"7f44a9-65850b41a113b\"",
+      "lastModified": "Wed, 05 Aug 2026 18:11:42 GMT",
       "bytes": 8340649,
       "sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e"
     }

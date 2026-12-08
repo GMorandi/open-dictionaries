@@ -14,8 +14,19 @@ All 12 dictionaries under `dict/` are stored as deterministic, sorted, uncompres
 - `dict/jp_machi_seed.tsv` — 57,681 Japanese Kanji/Kana locality & town names with `CHOME` flags (GeoNames JP `CC-BY 4.0`, ~0.73 MB plain UTF-8).
 - `dict/jp_kanji_variants.tsv` — 366 Japanese Kyujitai-to-Shinjitai variant mappings (Unicode Unihan `kJapaneseNewVariant`, `Unicode-3.0`).
 - Remaining 8 static rule dictionaries (`road_suffixes.tsv`, `country_aliases.tsv`, `branch_qualifiers.tsv`, `industry_generics.txt`, `care_of_markers.tsv`, `cjk_city_prefixes.txt`, `legacy_del_repairs.tsv`, `legacy_seam_lexicon.tsv`) completing the 12-file `DecisionBundle` dictionary contract.
-- `SOURCES.json` — Exact upstream download URLs, licenses, and SHA-256 checksums for every input and compiled output.
-- `scripts/build_dictionaries.py` — Zero-dependency Python 3 compiler to reproduce all files cleanly.
+- `SOURCES.json` — Exact upstream download URLs, HTTP `ETag`/`Last-Modified`, licenses, and SHA-256 checksums for every input and compiled output.
+- `seeds/` — Self-contained public baseline seeds (~15 KB) so compilation runs standalone without external repo access.
+- `scripts/fetch_upstream.py` — Zero-dependency upstream `HEAD` change detector (with automatic GLEIF ELF latest CSV discovery) and verified downloader.
+- `scripts/build_dictionaries.py` — Zero-dependency Python 3 compiler to reproduce all 12 files cleanly.
+- `scripts/validate_dictionaries.py` — Automated schema, anti-collapse, hierarchy, and disambiguation/ambiguity release gate.
+
+## Automated Weekly Updates (GitHub Actions)
+- `.github/workflows/update-dictionaries.yml` runs every Monday at `03:00 UTC` (and supports manual `workflow_dispatch`):
+  1. Probes all 10 upstream datasets via lightweight HTTP `HEAD` (`url`, `ETag`, `Content-Length`) against `SOURCES.json` — exits immediately with zero downloads when unchanged.
+  2. When upstream changes, downloads, verifies ZIP integrity, and recompiles `dict/*`.
+  3. Checks `git diff --quiet -- dict/` — skips committing if compiled plain-text outputs are byte-for-byte identical.
+  4. Runs `scripts/validate_dictionaries.py` (12-file schema, `< 40 MiB` cap, max 5% row-drop anti-collapse check, cycle-free `<= 4`-hop hierarchy, and disambiguation/ambiguity invariants).
+  5. Only when every gate passes, commits and pushes directly to `main`. Downstream Polaris repositories stay pinned to their Git submodule commit SHA until explicitly upgraded (`git submodule update --remote`).
 
 ## Usage in Polaris
 When mounted as a Git submodule at `data/open-dictionaries`:

@@ -1,0 +1,24 @@
+# geoname_id	country_iso2	admin1_code	canonical_name	aliases_pipe_separated	population	parent_geoname_id	postal_patterns
+1796236	CN	23	Shanghai	上海|上海市|shanghai shi|shanghai municipality	24874500	
+1798508	CN	23	Pudong	浦东|浦东新区|pudong new area|pudong xinqu	5681512	1796236
+1795565	CN	30	Shenzhen	深圳|深圳市|shenzhen shi	17560061	
+1809858	CN	30	Guangzhou	广州|广州市|canton|guangzhou shi	18676605	
+1816670	CN	22	Beijing	北京|北京市|peking|beijing shi	21893095	
+1886760	CN	04	Suzhou	苏州|苏州市|suzhou shi	12748262	
+1808926	CN	02	Hangzhou	杭州|杭州市|hangzhou shi	11936010	
+1850147	JP	40	Tokyo	東京|東京都|トウキョウト|tokyo-to|toukyou|tokyo metropolis	13960000
+1852490	JP	40	Shibuya	渋谷|渋谷区|shibuya-ku	243883	1850147
+1864529	JP	40	Chiyoda	千代田|千代田区|chiyoda-ku	66680	1850147
+1864420	JP	40	Chuo	中央|中央区|chuo-ku	169179	1850147
+1853909	JP	32	Osaka	大阪|大阪市|大阪府|osaka-shi|osaka-fu	2752412	
+1864421	JP	32	Chuo	中央|中央区|chuo-ku	103786	1853909
+1880252	SG	00	Singapore	新加坡|singapura	5686000	
+2867714	DE	02	Munich	München|munchen|muenchen|慕尼黑	1488202		80*|81*
+2911298	DE	04	Hamburg	汉堡|hansestadt hamburg	1852478	
+5128581	US	NY	New York	NYC|New York City|Brooklyn|Manhattan|纽约	8804190	
+4250542	US	IL	Springfield	springfield	114394	
+4951788	US	MA	Springfield	springfield	155929	
+4409896	US	MO	Springfield	springfield	169176	
+1835848	KR	11	Seoul	서울|서울특별시|首尔	9776000	
+3173435	IT	09	Milan	Milano|米兰	1396059	
+2643743	GB	ENG	London	伦敦	8982000	

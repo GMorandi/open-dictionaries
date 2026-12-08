@@ -808,8 +808,11 @@ def build_legal_forms(raw_dir: Path, baseline_path: Path, out_path: Path) -> Tup
             if alias:
                 add_candidate(alias, grp)
 
-    # 3. Enrich from GLEIF ISO 20275 ELF v1.6 (CC0)
-    with (raw_dir / "gleif_elf_v1.6.csv").open("r", encoding="utf-8-sig", newline="") as f:
+    # 3. Enrich from GLEIF ISO 20275 ELF (CC0)
+    gleif_path = raw_dir / "gleif_elf.csv"
+    if not gleif_path.is_file():
+        gleif_path = raw_dir / "gleif_elf_v1.6.csv"
+    with gleif_path.open("r", encoding="utf-8-sig", newline="") as f:
         reader = csv.DictReader(f)
         for row in reader:
             if (row.get("ELF Status ACTV/INAC") or "").strip().upper() != "ACTV":
@@ -941,19 +944,31 @@ def build_jp_kanji_variants(raw_dir: Path, baseline_path: Path, out_path: Path) 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Compile Polaris open dictionaries to plain UTF-8 TSV/TXT.")
     parser.add_argument("--raw-dir", type=Path, required=True, help="Directory holding downloaded upstream datasets")
-    parser.add_argument("--polaris-root", type=Path, required=True, help="Path to Polaris repository root")
     parser.add_argument("--out-dir", type=Path, required=True, help="Output open-dictionaries repository root")
+    parser.add_argument("--seeds-dir", type=Path, default=None, help="Directory holding baseline seed dictionaries (defaults to <out-dir>/seeds)")
+    parser.add_argument("--polaris-root", type=Path, default=None, help="Optional Polaris repo root to read seeds directly from")
+    parser.add_argument("--meta-json", type=Path, default=None, help="Optional upstream fetch metadata JSON with ETag/Last-Modified/resolved URLs")
     args = parser.parse_args()
 
     dict_out = args.out_dir / "dict"
-    polaris_dict = args.polaris_root / "src/main/resources/dict"
-    polaris_bench_geo = args.polaris_root / "src/test/resources/dict/geonames_m7_benchmark.tsv"
+    if args.polaris_root is not None:
+        seed_dir = args.polaris_root / "src/main/resources/dict"
+        bench_geo = args.polaris_root / "src/test/resources/dict/geonames_m7_benchmark.tsv"
+    else:
+        seed_dir = args.seeds_dir if args.seeds_dir is not None else (args.out_dir / "seeds")
+        bench_geo = seed_dir / "geonames_m7_benchmark.tsv"
+
+    meta_by_key: Dict[str, dict] = {}
+    if args.meta_json is not None and args.meta_json.is_file():
+        meta_doc = json.loads(args.meta_json.read_text(encoding="utf-8"))
+        for entry in meta_doc.get("sources", []):
+            meta_by_key[entry["key"]] = entry
 
     stats: Dict[str, dict] = {}
 
     rows, size = build_geonames(
         args.raw_dir,
-        [polaris_dict / "geonames_cities_seed.tsv", polaris_bench_geo],
+        [seed_dir / "geonames_cities_seed.tsv", bench_geo],
         dict_out / "geonames_cities.tsv",
     )
     stats["dict/geonames_cities.tsv"] = {
@@ -964,7 +979,7 @@ def main() -> None:
 
     rows, size = build_legal_forms(
         args.raw_dir,
-        polaris_dict / "legal_forms.tsv",
+        seed_dir / "legal_forms.tsv",
         dict_out / "legal_forms.tsv",
     )
     stats["dict/legal_forms.tsv"] = {
@@ -975,7 +990,7 @@ def main() -> None:
 
     rows, size = build_jp_machi(
         args.raw_dir,
-        polaris_dict / "jp_machi_seed.tsv",
+        seed_dir / "jp_machi_seed.tsv",
         dict_out / "jp_machi_seed.tsv",
     )
     stats["dict/jp_machi_seed.tsv"] = {
@@ -986,7 +1001,7 @@ def main() -> None:
 
     rows, size = build_jp_kanji_variants(
         args.raw_dir,
-        polaris_dict / "jp_kanji_variants.tsv",
+        seed_dir / "jp_kanji_variants.tsv",
         dict_out / "jp_kanji_variants.tsv",
     )
     stats["dict/jp_kanji_variants.tsv"] = {
@@ -996,7 +1011,7 @@ def main() -> None:
     }
 
     for fname in STATIC_COPY_FILES:
-        src = polaris_dict / fname
+        src = seed_dir / fname
         dst = dict_out / fname
         shutil.copyfile(src, dst)
         with dst.open("r", encoding="utf-8") as f:
@@ -1007,62 +1022,73 @@ def main() -> None:
             "sha256": sha256_file(dst),
         }
 
+    gleif_file = "gleif_elf.csv" if (args.raw_dir / "gleif_elf.csv").is_file() else "gleif_elf_v1.6.csv"
     upstream_manifest = [
         {
+            "key": "geonames_cities500",
             "name": "GeoNames cities500",
             "url": "https://download.geonames.org/export/dump/cities500.zip",
             "license": "CC-BY-4.0",
             "file": "cities500.zip",
         },
         {
+            "key": "geonames_admin1",
             "name": "GeoNames admin1CodesASCII",
             "url": "https://download.geonames.org/export/dump/admin1CodesASCII.txt",
             "license": "CC-BY-4.0",
             "file": "admin1CodesASCII.txt",
         },
         {
+            "key": "geonames_admin2",
             "name": "GeoNames admin2Codes",
             "url": "https://download.geonames.org/export/dump/admin2Codes.txt",
             "license": "CC-BY-4.0",
             "file": "admin2Codes.txt",
         },
         {
+            "key": "geonames_hierarchy",
             "name": "GeoNames hierarchy",
             "url": "https://download.geonames.org/export/dump/hierarchy.zip",
             "license": "CC-BY-4.0",
             "file": "hierarchy.zip",
         },
         {
+            "key": "geonames_alternate_names",
             "name": "GeoNames alternateNamesV2",
             "url": "https://download.geonames.org/export/dump/alternateNamesV2.zip",
             "license": "CC-BY-4.0",
             "file": "alternateNamesV2.zip",
         },
         {
+            "key": "geonames_postal",
             "name": "GeoNames postal allCountries",
             "url": "https://download.geonames.org/export/zip/allCountries.zip",
             "license": "CC-BY-4.0",
             "file": "postal_allCountries.zip",
         },
         {
+            "key": "geonames_jp",
             "name": "GeoNames JP localities",
             "url": "https://download.geonames.org/export/dump/JP.zip",
             "license": "CC-BY-4.0",
             "file": "JP_geonames.zip",
         },
         {
-            "name": "GLEIF ISO 20275 Entity Legal Forms v1.6",
+            "key": "gleif_elf",
+            "name": "GLEIF ISO 20275 Entity Legal Forms",
             "url": "https://www.gleif.org/lei-data/code-lists/iso-20275-entity-legal-forms-code-list/2026-02-19-elf-code-list-v1.6.csv",
             "license": "CC0-1.0",
-            "file": "gleif_elf_v1.6.csv",
+            "file": gleif_file,
         },
         {
+            "key": "rigour_org_types",
             "name": "OpenSanctions rigour org_types",
             "url": "https://raw.githubusercontent.com/opensanctions/rigour/main/resources/names/org_types.yml",
             "license": "MIT",
             "file": "rigour_org_types.yml",
         },
         {
+            "key": "unicode_unihan",
             "name": "Unicode Unihan Database",
             "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
             "license": "Unicode-3.0",
@@ -1071,6 +1097,13 @@ def main() -> None:
     ]
     for item in upstream_manifest:
         p = args.raw_dir / item["file"]
+        meta = meta_by_key.get(item["key"], {})
+        if meta.get("url"):
+            item["url"] = meta["url"]
+        if meta.get("etag"):
+            item["etag"] = meta["etag"]
+        if meta.get("lastModified"):
+            item["lastModified"] = meta["lastModified"]
         item["bytes"] = p.stat().st_size
         item["sha256"] = sha256_file(p)
         del item["file"]
